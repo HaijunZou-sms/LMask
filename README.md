@@ -55,6 +55,8 @@ python driver/test_dumas.py
 ```
 
 ### Training
+For SwanLab cloud logging, install SwanLab (`pip install swanlab`), then run `swanlab login` or set `SWANLAB_API_KEY` in your environment before starting training.
+
 ```bash
 python run.py experiment=main/tsptw/tsptw50-medium
 ```

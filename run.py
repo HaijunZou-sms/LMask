@@ -1,5 +1,4 @@
 from typing import List, Optional, Tuple
-import os
 import hydra
 import lightning as L
 import pyrootutils
@@ -15,7 +14,6 @@ pyrootutils.setup_root(__file__, indicator= ".gitignore", pythonpath=True)
 
 
 log = utils.get_pylogger(__name__)
-os.environ["SWANLAB_API_KEY"] = "***REMOVED***"
 
 @utils.task_wrapper
 def run(cfg: DictConfig) -> Tuple[dict, dict]:
